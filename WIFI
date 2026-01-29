@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>REVIVAL WiFi Payment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b1220;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.box{
+    background:#020617;
+    padding:25px;
+    border-radius:14px;
+    width:330px;
+    box-shadow:0 0 25px rgba(0,0,0,.6);
+    text-align:center;
+}
+h1{color:#38bdf8;margin-bottom:5px;}
+.plan{
+    background:#1e293b;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+}
+.btn{
+    margin-top:10px;
+    background:#22c55e;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+.btn:hover{background:#16a34a;}
+.small{
+    font-size:12px;
+    color:#94a3b8;
+    margin-top:15px;
+}
+.pay{
+    color:#facc15;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h1>REVIVAL WiFi</h1>
+<p>Select Internet Package</p>
+
+<div class="plan">
+<strong>KES 30</strong><br>
+24 Hours Unlimited<br>
+<button class="btn" onclick="pay(30,'24 Hours')">Pay</button>
+</div>
+
+<div class="plan">
+<strong>KES 200</strong><br>
+7 Days Unlimited<br>
+<button class="btn" onclick="pay(200,'7 Days')">Pay</button>
+</div>
+
+<p class="small">
+Pay via M-Pesa to:<br>
+<span class="pay">0793841592</span><br><br>
+After payment, reconnect to Wi-Fi.<br>
+Connection expires automatically.
+</p>
+</div>
+
+<script>
+function pay(amount, time){
+    alert(
+        "Pay KES " + amount +
+        " for " + time +
+        " via M-Pesa to 0793841592.\n\n" +
+        "After payment, reconnect to REVIVAL WiFi."
+    );
+}
+</script>
+
+</body>
+</html>
